@@ -13,6 +13,8 @@ namespace Hyperzod\HyperzodSdkPhp\Service;
  * @property TenantService $tenantService
  * @property BillingService $billingService
  * @property NotificationService $notificationService
+ * @property MerchantService $merchantService
+ * @property AddressService $addressService
  */
 class CoreServiceFactory extends AbstractServiceFactory
 {
@@ -29,6 +31,7 @@ class CoreServiceFactory extends AbstractServiceFactory
         'billing' => BillingService::class,
         'notification' => NotificationService::class,
         'merchant' => MerchantService::class,
+        'address' => AddressService::class,
     ];
 
     protected function getServiceClass($name)
