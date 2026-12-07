@@ -35,25 +35,25 @@ class AuthService extends AbstractService
    }
 
    /**
-    * List the tenant's customers (admin scope).
+    * List the tenant's users (admin scope, /admin/v1).
     *
     * @param array $params tenant_id, page, per_page
     *
     * @throws \Exception if the request fails
     */
-   public function adminListUsers(array $params)
+   public function listUsers(array $params)
    {
       return $this->request(HttpMethodEnum::GET, '/admin/v1/auth/user/all', $params);
    }
 
    /**
-    * Search the tenant's customers (admin scope).
+    * Search the tenant's users (admin scope, /admin/v1).
     *
     * @param array $params tenant_id, q, page, per_page
     *
     * @throws \Exception if the request fails
     */
-   public function adminSearchUsers(array $params)
+   public function searchUsers(array $params)
    {
       return $this->request(HttpMethodEnum::GET, '/admin/v1/auth/user/search', $params);
    }
